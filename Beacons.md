@@ -1,5 +1,3 @@
-# Beacons
-
 For access to the /api/v2/beacons endpoint you must be [Authenticated](https://github.com/bkon-connect/phy-api-docs/wiki/Authentication)
 
 #### GET `/api/v2/beacons`
