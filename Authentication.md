@@ -2,13 +2,13 @@ For access to the API, users must either:
 
 ### Login via Web Client `/login`
 
-login via the web client and have a cookie based session running.  Note: this will mainly be for internal usage for building out SPA style pages and accessing payloads via AJAX in React.
+Login via the web client and have a cookie based session running. Note: this will mainly be for internal usage for building out SPA style pages and accessing payloads via AJAX in React.
 
-An example of this is purely:
+Examples:
 
-a) if a user has logged in via web client, then they're client, via session cookie, can access the endpoints
+a) If a user has logged in via web client, then their client, via session cookie, can access the endpoints
 
-b) alternatively, any client that supports cookie sessions can also login.  An example via `curl` is:
+b) Alternatively, any client that supports cookie sessions can also login. An example via `curl` is:
 
 ```
 $ curl - H "Accept: application/json" \
@@ -33,6 +33,6 @@ $ curl -H "Accept: application/json" \
 > https://my.phy.net/api/v1/login
 ```
 
-Note: although this is via `curl`, inside of React apps, you would simply use `superagent` to just `request` a `POST` to these endpoints.  As a internal developer, you will just allow them to login as normally - the JWT endpoints exist for external developers / users.
+Note: Although this is via `curl`, inside of React apps, you would simply use `superagent` to just `request` a `POST` to these endpoints.  As an internal developer, you will just allow them to login as they normally do - the JWT endpoints exist for external developers / users.
 
-Note: these are for our custom api endpoints, not swagger style ones.
+Note: These are for our custom API endpoints, not swagger style ones.
