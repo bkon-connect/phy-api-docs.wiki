@@ -43,7 +43,7 @@ The index endpoint that returns `current` and `future` events.  Example payload:
 
 Show endpoint for an individual event based on event ID.
 
-Example payload
+Example payload:
 
 ```
 {
@@ -162,7 +162,7 @@ The update endpoint for individual `Event` resources.  Requires an ID.
 
 Additionally, in order to update an event, ALL update requests must be sent with:
 
-* a list of beacon ids in array form
+* a list of beacon IDs in array form
 * a start and stop time in an array date pair form
 * a timezone region (to retain accuracy)
 
