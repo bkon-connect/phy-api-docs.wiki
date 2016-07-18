@@ -14,7 +14,7 @@ b) Alternatively, any client that supports cookie sessions can also login. An ex
 $ curl - H "Accept: application/json" \
 > -H "Content-Type: application/json" \
 > -X POST \
-> -d {"email":<your email>, "password":<your password>} \
+> -d '{"email":<your email>, "password":<your password>}' \
 > --cookie-jar ./cookies.txt \ ## example of saving a cookie
 > https://my.phy.net/login
 ```
