@@ -1,8 +1,10 @@
-For access to the `/api/v2/users` endpoint you must be [Authenticated](https://github.com/bkon-connect/phy-api-docs/wiki/Authentication)
+For access to the `/api/v2/users` endpoint you must be [Authenticated](https://github.com/bkon-connect/phy-api-docs/wiki/Authentication).
 
 #### GET `/api/v2/users/`
 
-The index endpoint that returns all users for an account. Example payload:
+The index endpoint that returns all users for an account. 
+
+Example payload:
 
 ```
 [
