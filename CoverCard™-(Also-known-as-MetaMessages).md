@@ -1,4 +1,6 @@
-The `Meta Message` resource is special in the sense that it is only created/read/updated/destroyed through other resources.  Currently this is restricted to `Event` and `Destination` resources.
+NOTE: The new name for MetaMessage is CoverCard™. 
+
+The `Meta Message` resource is special in the sense that it is only created/read/updated/destroyed through other resources.  Currently, this is restricted to `Event` and `Destination` resources.
 
 The workflow to create a `Meta Message` on all future resources is done by passing up:
 
