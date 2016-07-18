@@ -30,7 +30,7 @@ $ curl -H "Accept: application/json" \
 > -H "Content-Type: application/json" \
 > -X POST \
 > -d '{"email":"testing.demo@phy.net", "password":"testing.demo"}' \
-> https://my.phy.net/api/v1/login
+> https://my.phy.net/api/v2/login
 ```
 
 Note: Although this is via `curl`, inside of React apps, you would simply use `superagent` to just `request` a `POST` to these endpoints.  As an internal developer, you will just allow them to login as they normally do - the JWT endpoints exist for external developers / users.
