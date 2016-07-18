@@ -1,8 +1,9 @@
-For access to the /api/v2/beacons endpoint you must be [Authenticated](https://github.com/bkon-connect/phy-api-docs/wiki/Authentication)
+For access to the /api/v2/beacons endpoint, you must be [Authenticated](https://github.com/bkon-connect/phy-api-docs/wiki/Authentication)
 
 #### GET `/api/v2/beacons`
 
-Index endpoint for returning all beacons that belong to the user's account.  Example payload:
+Index endpoint for returning all beacons that belong to the user's account. 
+Example payload:
 
 ```
 [
@@ -70,7 +71,8 @@ Index endpoint for returning all beacons that belong to the user's account.  Exa
 
 #### GET `/api/v2/beacons/:id`
 
-Show endpoint for returning a fully populated `Beacon`.  Example payload:
+Show endpoint for returning a fully populated `Beacon`.
+Example payload:
 
 ```
 [
@@ -217,4 +219,4 @@ Upon claim, a the fully populated, updated document will be returned.  See `GET 
 
 Release a beacon.
 
-Upon deletion a 200 status code will be returned.
+Upon deletion, a 200 status code will be returned.
