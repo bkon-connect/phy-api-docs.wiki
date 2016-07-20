@@ -1,9 +1,10 @@
-For access to the /api/v2/beacons endpoint, you must be [Authenticated](https://github.com/bkon-connect/phy-api-docs/wiki/Authentication)
+# API V2 Beacons
 
+For access to the /api/v2/beacons endpoint you must be [Authenticated](https://github.com/bkon-connect/phy/wiki/API-Authentication)
+<br><br>
 #### GET `/api/v2/beacons`
 
-Index endpoint for returning all beacons that belong to the user's account. 
-Example payload:
+Index endpoint for returning all beacons that belong to the user's account.  Example payload:
 
 ```
 [
@@ -68,11 +69,10 @@ Example payload:
     ...
 ]
 ```
-
+<br><br>
 #### GET `/api/v2/beacons/:id`
 
-Show endpoint for returning a fully populated `Beacon`.
-Example payload:
+Show endpoint for returning a fully populated `Beacon`.  Example payload:
 
 ```
 [
@@ -154,7 +154,7 @@ Example payload:
     }
 ]
 ```
-
+<br><br>
 #### PUT/PATCH `/api/v2/beacons`
 
 Update endpoint for beacons.  Parameters are:
@@ -208,15 +208,32 @@ Update endpoint for beacons.  Parameters are:
 
 Upon update, a the fully populated, updated document will be returned.  See `GET /api/v2/beacons/:id` example payload for example return.
 
-
+<br><br>
 #### PUT/PATCH `/api/v2/beacons/claim`
 
-Claim a beacon.  Submit a PUT request with the beacon's ID.
+Claim a beacon.  Submit a PUT request with an array beacon IDs.  Example:
+
+```
+'{"beaconIds": ["abc123", "xyz456"]}'
+```
+
+Example response:
+
+```
+{
+  "message": "Beacons assigned.",
+  "validIds": ["abc123", "xyz456"],
+  "invalidIds": []
+}
+```
+
+`validIds` are Beacon IDs that have been successfully claimed.  `invalidIds` are ones that were not.  An example of an invalidId would be a phyId that does not exist.
 
 Upon claim, a the fully populated, updated document will be returned.  See `GET /api/v2/beacons/:id` example payload for example return.
-
+<br><br>
 #### DELETE `/api/v2/beacons/:id/release`
 
 Release a beacon.
 
-Upon deletion, a 200 status code will be returned.
+Upon deletion a 200 status code will be returned.
+<br><br>
