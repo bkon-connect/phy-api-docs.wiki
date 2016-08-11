@@ -155,7 +155,7 @@ Show endpoint for returning a fully populated `Beacon`.  Example payload:
 ]
 ```
 <br><br>
-#### PUT/PATCH `/api/v2/beacons`
+#### PUT/PATCH `/api/v2/beacons/:id`
 
 Update endpoint for beacons.  Parameters are:
 <table>
@@ -209,7 +209,7 @@ Update endpoint for beacons.  Parameters are:
 Upon update, a the fully populated, updated document will be returned.  See `GET /api/v2/beacons/:id` example payload for example return.
 
 <br><br>
-#### PUT/PATCH `api/v2/beacons/bulk-update
+#### PUT/PATCH `api/v2/beacons/bulk-update`
 
 Endpoint for updating multiple beacons.
 
