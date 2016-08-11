@@ -209,41 +209,6 @@ Update endpoint for beacons.  Parameters are:
 Upon update, a the fully populated, updated document will be returned.  See `GET /api/v2/beacons/:id` example payload for example return.
 
 <br><br>
-#### PUT/PATCH `api/v2/beacons/bulk-update`
-
-Endpoint for updating multiple beacons.
-
-Parameters:
-
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg .tg-yw4l{vertical-align:top}
-</style>
-<table class="tg">
-  <tr>
-    <th class="tg-yw4l">Parameter</th>
-    <th class="tg-yw4l">Example</th>
-    <th class="tg-yw4l">Notes</th>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">"beaconIds"</td>
-    <td class="tg-yw4l">['abc123', 'xyz456']</td>
-    <td class="tg-yw4l">`Array` of `String`s - Required.  A list of beacon Ids</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">"update"</td>
-    <td class="tg-yw4l">{"name":"example", "desc": "example", ... }</td>
-    <td class="tg-yw4l">`Object` - See the `/api/v2/beacons` update endpoint for list of valid parameters.</td>
-  </tr>
-</table>
-
-Example response:
-
-`200` status code.  If the client requires an updated list, please re-fetch from `/api/v2/beacons` index.
-
-<br><br>
 #### PUT/PATCH `/api/v2/beacons/claim`
 
 Claim a beacon.  Submit a PUT request with an array beacon IDs.  Example:
