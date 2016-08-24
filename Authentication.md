@@ -11,7 +11,7 @@ a) If a user has logged in via web client, then their client, via session cookie
 b) Alternatively, any client that supports cookie sessions can also login. An example via `curl` is:
 
 ```
-$ curl - H "Accept: application/json" \
+$ curl -H "Accept: application/json" \
 > -H "Content-Type: application/json" \
 > -X POST \
 > -d '{"email":<your email>, "password":<your password>}' \
