@@ -76,7 +76,7 @@ The following query parameters can be appended to the `GET` request:
 
 <table>
   <tr>
-    <th>query parameter</th>
+    <th>Query Parameter</th>
     <th>Example</th>
     <th>Notes</th>
   </tr>
