@@ -70,6 +70,40 @@ Index endpoint for returning all beacons that belong to the user's account.  Exa
 ]
 ```
 <br><br>
+**GET Query Params for `INDEX`**
+<br>
+
+The following query parameters can be appended to the `GET` request:
+
+<table>
+  <tr>
+    <th>query parameter</th>
+    <th>Example</th>
+    <th>Notes</th>
+  </tr>
+  <tr>
+    <td>limit</td>
+    <td>/api/v2/beacons?limit=5</td>
+    <td>Number of beacons to return in the payload</td>
+  </tr>
+  <tr>
+    <td>skip</td>
+    <td>/api/v2/beacons?skip=5</td>
+    <td>Number of beacons to skip over when fetching</td>
+  </tr>
+  <tr>
+    <td>sort</td>
+    <td>/api/v2/beacons?sort=name</td>
+    <td>The beacon field to sort the payload by</td>
+  </tr>
+</table>
+
+An example of paginating a list of beacons by name would be:
+
+Page 1 -> `api/v2/beacons?limit=5&sort=name`
+
+Page 2 -> `api/v2/beacons?limit=5&skip=7&sort=name`
+<br><br>
 #### GET `/api/v2/beacons/:id`
 
 Show endpoint for returning a fully populated `Beacon`.  Example payload:
