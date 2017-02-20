@@ -85,6 +85,16 @@ Parameters that can be passed up:
     <td>`Boolean` - defaults to `false`.  Optional.</td>
   </tr>
   <tr>
+    <td>"tapAction"</td>
+    <td>{"actionType": "Call", "to": "867-5309"}</td>
+    <td>`Object` - Optional.  See Tap Action API docs for more options</td>
+  </tr>
+  <tr>
+    <td>"tapActionActive"</td>
+    <td>true</td>
+    <td>`Boolean` - defaults to `false`.  Optional.</td>
+  </tr>
+  <tr>
     <td>"proximity"</td>
     <td>2</td>
     <td>`Int` - defaults to `2.  Can be `-1`, `0`, `1`, `2`</td>
@@ -139,6 +149,16 @@ Arguments:
   </tr>
   <tr>
     <td>"metaMessageActive"</td>
+    <td>true</td>
+    <td>`Boolean` - defaults to `false`.  Optional.</td>
+  </tr>
+  <tr>
+    <td>"tapAction"</td>
+    <td>{"actionType": "Call", "to": "867-5309"}</td>
+    <td>`Object` - Optional.  See Tap Action API docs for more options</td>
+  </tr>
+  <tr>
+    <td>"tapActionActive"</td>
     <td>true</td>
     <td>`Boolean` - defaults to `false`.  Optional.</td>
   </tr>
