@@ -104,7 +104,7 @@ Create a new `microsite` resource.  Valid parameters are:
   <tr>
     <td>content</td>
     <td>[<br>  {contentType: 'Paragraph', body: 'Hello Paragraph'},<br>  {contentType: 'Header', body: 'Hello Header'}<br>]</td>
-    <td>Array of Microsite Content Objects - see Microsite Content wiki for more</td>
+    <td>Array of Microsite Content Objects - see [MicroSite Content Wiki](https://github.com/bkon-connect/phy-api-docs/wiki/MicroSite-Content) for more</td>
   </tr>
   <tr>
     <td>faviconUrl</td>
@@ -124,7 +124,7 @@ Create a new `microsite` resource.  Valid parameters are:
   <tr>
     <td>owners</td>
     <td>['idOfOwner']</td>
-    <td>Array of Ref Ids - reference IDs to owners of the microsite.  Like meta messages, this is to account for bulk ownership / usage of a microsite. Required.</td>
+    <td>Array of Ref Ids - reference IDs to owners of the MicroSite.  Like meta messages, this is to account for bulk ownership / usage of a microsite. Required.</td>
   </tr>
   <tr>
     <td>ownerType</td>
