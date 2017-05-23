@@ -1,4 +1,4 @@
-# API V2 App Beacons
+# API V2 Apps
 
 For access to the /api/v2/apps endpoint you must be [Authenticated](https://github.com/bkon-connect/phy/wiki/API-Authentication)
 
@@ -45,6 +45,7 @@ Show endpoint for retrieving a specific app's details. Example Response:
   "name": "testing"
 }
 ```
+
 
 #### GET `/api/v2/apps/:id/beacons`
 
@@ -215,6 +216,7 @@ Show endpoint for the relationship between a beacon and an app. Includes the bea
   "deactivated": false
 }
 ```
+
 
 #### PUT `/api/v2/apps/:id/beacons/:beaconId`
 
