@@ -12,11 +12,11 @@ b) Alternatively, any client that supports cookie sessions can also login. An ex
 
 ```
 $ curl -H "Accept: application/json" \
-> -H "Content-Type: application/json" \
-> -X POST \
-> -d '{"email":<your email>, "password":<your password>}' \
-> --cookie-jar ./cookies.txt \ ## example of saving a cookie
-> https://my.phy.net/login
+-H "Content-Type: application/json" \
+-X POST \
+-d '{"email":<your email>, "password":<your password>}' \
+--cookie-jar ./cookies.txt \ ## example of saving a cookie
+https://my.phy.net/login
 ```
 
 ### Login via JWT `/api/v2/login`
@@ -27,10 +27,10 @@ An example of a request to authenticate would look like:
 
 ```
 $ curl -H "Accept: application/json" \
-> -H "Content-Type: application/json" \
-> -X POST \
-> -d '{"email":"testing.demo@phy.net", "password":"testing.demo"}' \
-> https://my.phy.net/api/v2/login
+-H "Content-Type: application/json" \
+-X POST \
+-d '{"email":"testing.demo@phy.net", "password":"testing.demo"}' \
+https://my.phy.net/api/v2/login
 ```
 
 Note: Although this is via `curl`, inside of React apps, you would simply use `superagent` to just `request` a `POST` to these endpoints.  As an internal developer, you will just allow them to login as they normally do - the JWT endpoints exist for external developers / users.
