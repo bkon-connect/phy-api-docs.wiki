@@ -1,5 +1,6 @@
 ## PHY.net API Endpoints
 
+* [Apps](https://github.com/bkon-connect/phy-api-docs/wiki/Apps)
 * [Authentication](https://github.com/bkon-connect/phy-api-docs/wiki/Authentication)
 * [Beacons](https://github.com/bkon-connect/phy-api-docs/wiki/Beacons)
 * [Destinations](https://github.com/bkon-connect/phy-api-docs/wiki/Destinations)
