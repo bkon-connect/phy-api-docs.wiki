@@ -227,7 +227,6 @@ Update endpoint for beacons.  Parameters are:
     <th>Example</th>
     <th>Notes</th>
   </tr>
-    'filterIncludes',
   <tr>
     <td>"url"</td>
     <td>"https://google.com"</td>
