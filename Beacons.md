@@ -2,7 +2,7 @@
 
 For access to the /api/v2/beacons endpoint you must be [Authenticated](https://github.com/bkon-connect/phy/wiki/API-Authentication)
 <br><br>
-#### GET `/api/v2/beacons`
+### GET `/api/v2/beacons`
 
 Index endpoint for returning all beacons that belong to the user's account.  Example payload:
 
@@ -70,7 +70,7 @@ Index endpoint for returning all beacons that belong to the user's account.  Exa
 ]
 ```
 <br>
-### GET Query Params for `INDEX`
+GET Query Params for `INDEX`
 
 <br>
 The following query parameters can be appended to the `GET` request:
