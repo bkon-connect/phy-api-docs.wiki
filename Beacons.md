@@ -70,7 +70,7 @@ Index endpoint for returning all beacons that belong to the user's account.  Exa
 ]
 ```
 <br>
-**GET Query Params for `INDEX`**
+### GET Query Params for `INDEX`
 <br>
 The following query parameters can be appended to the `GET` request:
 
