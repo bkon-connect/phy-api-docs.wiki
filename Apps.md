@@ -1,6 +1,6 @@
 # API V2 Apps
 
-For access to the /api/v2/apps endpoint you must be [Authenticated](https://github.com/bkon-connect/phy/wiki/API-Authentication)
+For access to the /api/v2/apps endpoint you must be [Authenticated](https://github.com/bkon-connect/phy-api-docs/wiki/Authentication)
 
 #### GET `/api/v2/apps`
 
